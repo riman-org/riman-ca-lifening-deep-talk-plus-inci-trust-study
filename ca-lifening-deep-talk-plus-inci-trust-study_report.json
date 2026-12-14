@@ -859,5 +859,9 @@
       ],
       "conclusion": "L'évaluation empirique de LIFENING Deep Talk Plus sur le marché canadien démontre une solide base de confiance ancrée dans la conformité réglementaire et la divulgation transparente des ingrédients. Avec une moyenne composite de 3,77 et des scores Top-2-Box élevés pour la protection de barrière (78,0 %) et l'efficacité apaisante (80,0 %), la formulation répond avec succès aux besoins physiologiques des consommateurs dans les microclimats froids et secs. La domination des réglementations de Santé Canada (94,0 % d'influence) confirme que la conformité locale est un différenciateur critique. Cependant, le NPS négatif (-11,0) signale une crise de promotion, alimentée par le scepticisme généralisé envers le greenwashing (100,0 % de barrière) et la complexité de l'interprétation INCI. Pour combler le fossé entre la satisfaction et la promotion, RIMAN doit prioriser le contenu éducatif qui simplifie la logique INCI descendante et valide les bénéfices spécifiques de l'Oxyde de Zinc et de l'Extrait d'Aloe via des liens de tests tiers. Cibler le secteur esthétique B2B à forte affinité et les segments C-end aisés sera crucial pour amplifier l'élan du bouche-à-oreille dans le paysage compétitif des soins de la peau canadiens."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
